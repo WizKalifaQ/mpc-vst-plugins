@@ -1,12 +1,12 @@
 {
   "id": "subbloom",
   "name": "SubBloom",
-  "author": "DLK",
+  "author": "WizKalifaQ",
   "repo": "WizKalifaQ/SubBloom-MPC",
   "kind": "effect",
   "license": "MIT",
   "summary": "Octave subharmonic generator with live 64-column dual-waveform oscilloscope for standalone Akai MPC.",
   "style": "dynamics",
   "tags": ["bass", "subtractive", "analyzer"],
-  "screenshot": "https://raw.githubusercontent.com/WizKalifaQ/SubBloom-MPC/main/image1.jpg"
+  "screenshot": "https://raw.githubusercontent.com/WizKalifaQ/SubBloom-MPC/bb6a8b1/image1.jpg"
 }
