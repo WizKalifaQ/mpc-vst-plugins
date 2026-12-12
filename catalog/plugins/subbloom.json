@@ -7,7 +7,7 @@
   "license": "MIT",
   "min_os": "3.10.1",
   "summary": "Octave subharmonic generator: tracks the bass and adds phase-locked subs one or two octaves down, with a live dual-waveform oscilloscope.",
-  "style": "pitch",
+  "style": "pitch-vocal",
   "tags": ["bass", "octave", "analyzer"],
   "screenshot": "https://raw.githubusercontent.com/WizKalifaQ/SubBloom-MPC/a286701/image1.jpg"
 }
